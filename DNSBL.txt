@@ -2,6 +2,8 @@ update-dra.platform.hicloud.com
 sntr.avito.ru
 stats.avito.ru
 data-e5.brmtr.org
+||0268b590.click^
+||04fb0e7a.click^
 ||093cc482.buzz^
 ||093cc482.shop^
 ||093cc482.xyz^
@@ -11,6 +13,7 @@ data-e5.brmtr.org
 ||0e51009b.xyz^
 ||1000gbps.duckdns.org^
 ||138kasko.ru^
+||1454d3b1.click^
 ||1994collective.com^
 ||1994collective13.com^
 ||1agame.tv^
@@ -19,20 +22,30 @@ data-e5.brmtr.org
 ||1cbuhgalteria.com^
 ||1cscan.net^
 ||1tutor.ru^
+||2bd.net^
 ||2no.co^
 ||2sasprosnowmeprona.za.com^
 ||30b2c4e3.buzz^
 ||30b2c4e3.xyz^
+||342ab8a5.click^
+||342ab8a5.xyz^
 ||35prosnowmeprona.za.com^
+||45029605.xyz^
 ||46asharp-reviews.ru.com^
 ||4702c6.mom^
 ||476dd826.buzz^
 ||476dd826.shop^
 ||476dd826.xyz^
+||4a7420a0.click^
+||4b505953.click^
+||4f3934ae.click^
 ||4tressx.com^
 ||5491.cn.com^
 ||54asharp-reviews.sa.com^
+||5c34cf78.click^
 ||5microservices.com^
+||5rwssu8lpv.com^
+||68667.vip^
 ||68780006.net^
 ||73f.org^
 ||78smp.com^
@@ -43,13 +56,16 @@ data-e5.brmtr.org
 ||7e3bf414.buzz^
 ||7e3bf414.shop^
 ||7e3bf414.xyz^
+||7eae1f35.click^
 ||7mcn.capital^
 ||7mcn.casa^
+||81538468.xyz^
 ||82aea8d9.buzz^
 ||82aea8d9.shop^
 ||82aea8d9.xyz^
 ||8421.cn.com^
 ||89e.org^
+||8f8d405d.click^
 ||8ucddos.com^
 ||90359538.buzz^
 ||90359538.shop^
@@ -88,6 +104,8 @@ data-e5.brmtr.org
 ||adm-govuz.com^
 ||adobe-updater.net^
 ||advancgtos.shop^
+||adv-click-track.online^
+||adv-click-track.space^
 ||advebikp.beer^
 ||adveryx.biz^
 ||ae.org^
@@ -109,6 +127,7 @@ data-e5.brmtr.org
 ||airsttu.top^
 ||airtravellog.com^
 ||aiscore.it.com^
+||aistei.com^
 ||aitoall.ru^
 ||akamai-dns.com^
 ||akamai-east.org^
@@ -208,6 +227,7 @@ data-e5.brmtr.org
 ||asseppn.forum^
 ||assixny.xyz^
 ||astita.ru^
+||astorialaza.com^
 ||astracloud.cc^
 ||astro-kluch.ru^
 ||atelierdebondy.fr^
@@ -217,6 +237,7 @@ data-e5.brmtr.org
 ||atomihc.xyz^
 ||atual2025.com^
 ||atwebpages.com^
+||audit24.org^
 ||auditnotice-kg.com^
 ||auditok.org^
 ||aumpimyockapfrj.s3.us-east-1.amazonaws.com^
@@ -232,7 +253,9 @@ data-e5.brmtr.org
 ||aviatronika.online^
 ||avitotechnology.com^
 ||avptp.com^
+||awaserlogistics.com^
 ||awsdns-531.com^
+||axilvles.online^
 ||azure.com^
 ||azuremicrosoft.us^
 ||azurewebsites.net^
@@ -273,6 +296,7 @@ data-e5.brmtr.org
 ||baxe.pics^
 ||bazalt-vpk.site^
 ||bblive.in.net^
+||bboffice.site^
 ||b-buhgalteria.ru^
 ||bca-bank.top^
 ||b-cdn.net^
@@ -281,6 +305,7 @@ data-e5.brmtr.org
 ||beemooshka-v1.art^
 ||beget.ru^
 ||belgorod-energo.net^
+||bellwitch.online^
 ||beltifay.com^
 ||berend.org^
 ||best4service.net^
@@ -288,6 +313,7 @@ data-e5.brmtr.org
 ||bgfile.com^
 ||biatechglob.com^
 ||biavid.info^
+||bierhenkel-immo.com^
 ||bigbang.me^
 ||bigfile020.com^
 ||bigflx.net^
@@ -296,6 +322,7 @@ data-e5.brmtr.org
 ||big-tree.ru^
 ||billet-ru.net^
 ||binclloudapp.com^
+||biomediclife.com^
 ||birdsvpn.url^
 ||bitbucket.org^
 ||bitf9r.xyz^
@@ -311,6 +338,7 @@ data-e5.brmtr.org
 ||bloggoversikten.com^
 ||blolln.xyz^
 ||bloodydi.xin^
+||bloontechn.com^
 ||blossomthemesdemo.com^
 ||blotzm.xyz^
 ||bluehamham.com^
@@ -318,6 +346,7 @@ data-e5.brmtr.org
 ||bl-xp.ru^
 ||bmapps.org^
 ||bm-si.ru^
+||bmtr.org^
 ||bn-ki.ru^
 ||boeing-careers.com^
 ||boifse.shop^
@@ -352,6 +381,7 @@ data-e5.brmtr.org
 ||bucketadd.org^
 ||buhgalteriya1c.online^
 ||buhgalteriya1c.website^
+||buhotchet.com^
 ||buildacampervan.com^
 ||bukhgalter-x5group.com^
 ||bull-run.fun^
@@ -360,12 +390,14 @@ data-e5.brmtr.org
 ||buradabmwking.com^
 ||buradakimvar.com^
 ||burahrmp.forum^
+||burunagangababagmakeodionweginoyekelegid.duckdns.org^
 ||bussines-a.ru^
 ||butaqud.xyz^
 ||buttro.com^
 ||bystryvelosiped.com^
 ||c168-c168d.com^
 ||c168vip2.online^
+||c3bbe0e0.click^
 ||c3d7e0-l2mis5.ru^
 ||c4h10o.autos^
 ||c688de.com^
@@ -391,6 +423,7 @@ data-e5.brmtr.org
 ||careersworld.org^
 ||cargoboard.de^
 ||cariolis.com^
+||carlive.store^
 ||carprlce.ru^
 ||carptrvo.shop^
 ||carriertrucks.com^
@@ -402,6 +435,7 @@ data-e5.brmtr.org
 ||cattlegold.xyz^
 ||cckd6h3fsb6976au8o.jp.net^
 ||ccn.fdstat.vip^
+||ccoffice.site^
 ||ccwaterfall.com^
 ||cdglobalclouds.com^
 ||cdhgwnjjcw.xyz^
@@ -421,6 +455,8 @@ data-e5.brmtr.org
 ||centjp.xyz^
 ||ceremo.info^
 ||certif.cyou^
+||cert-update.online^
+||cert-update.space^
 ||cflbombardier.org^
 ||chalx.live^
 ||charlotte.eu.com^
@@ -508,9 +544,11 @@ data-e5.brmtr.org
 ||commandhq.org^
 ||computadorpj.com^
 ||comtions.com^
+||confidentialstays.com^
 ||configurationserv.com^
 ||consultant-info.ru^
 ||consultantl.ru^
+||contact-self.online^
 ||contact-vniir.digital^
 ||content-protect.net^
 ||contnm.xyz^
@@ -537,6 +575,7 @@ data-e5.brmtr.org
 ||cosmetic-shop.online^
 ||countrnncn.xyz^
 ||couplpx.top^
+||covearbor.shop^
 ||cowsfoot.xyz^
 ||cpuz.app^
 ||cpuz.pro^
@@ -545,6 +584,7 @@ data-e5.brmtr.org
 ||crazydns.bumbleshrimp.com^
 ||createformquestionshelper.com^
 ||creativeadb.com^
+||creativepoddesign.com^
 ||credit-bestsale.ru^
 ||criminaly.com^
 ||crimod.xyz^
@@ -579,6 +619,7 @@ data-e5.brmtr.org
 ||cusnick.com^
 ||cvrg7h3nwgyffrwu9iww6.com^
 ||cvrutteyynwfffgyui2w4.com^
+||cwisuz.com^
 ||cwrtwright.com^
 ||cyberposi.space^
 ||cyberservice24.com^
@@ -602,6 +643,7 @@ data-e5.brmtr.org
 ||daroughgan8hajous4.duckdns.org^
 ||daroughgan8hajous5.duckdns.org^
 ||dashlune.xyz^
+||dataprime.today^
 ||datatransfersrv.net^
 ||datesync-ntp.com^
 ||dawola.org^
@@ -615,6 +657,8 @@ data-e5.brmtr.org
 ||deadreset.com^
 ||deangp.xyz^
 ||debianapp.com^
+||debian-check.cloud^
+||debian-check.space^
 ||deb-ubuntu.com^
 ||decmzf.xyz^
 ||deepcloudspark.top^
@@ -638,6 +682,7 @@ data-e5.brmtr.org
 ||detectis.ru^
 ||detru.xyz^
 ||detruck.ru^
+||devon-uz.com^
 ||devruntime.cy^
 ||devscout.s3.amazonaws.com^
 ||dezinsekciya-top.ru^
@@ -733,6 +778,7 @@ data-e5.brmtr.org
 ||e9e92d9c.xyz^
 ||easy-download24.com^
 ||easylink.lol^
+||easytrns.com^
 ||easzxy.top^
 ||eboknt.xyz^
 ||e-bonds.ru^
@@ -741,6 +787,7 @@ data-e5.brmtr.org
 ||ecols.ru^
 ||e-connection.ru^
 ||edg3d.io^
+||edgecenter-cdn.net^
 ||edgeserv.ru^
 ||edgesnet.cc^
 ||edu.ar^
@@ -854,6 +901,7 @@ data-e5.brmtr.org
 ||fiwxznvnfzfxss.org^
 ||flamiwf.top^
 ||flarecastdns.com^
+||flashhub.net^
 ||flashsupport.org^
 ||fleepsterones.fun^
 ||flexish.shop^
@@ -865,6 +913,7 @@ data-e5.brmtr.org
 ||fortisec.online^
 ||forum-drom.ru^
 ||fotbalovavidea.cz^
+||fotorella.store^
 ||foundersinfluence.com^
 ||france-deguisement.fr^
 ||freeddns.org^
@@ -872,6 +921,7 @@ data-e5.brmtr.org
 ||fritron.xyz^
 ||frowjyx.top^
 ||frozi.cc^
+||frozitica.org^
 ||fruiunp.qpon^
 ||frustreghm.xyz^
 ||fstec.pro^
@@ -936,6 +986,7 @@ data-e5.brmtr.org
 ||git-windows.org^
 ||gkrzn.ru^
 ||glary-utilities.com^
+||glavaudit.org^
 ||gleeze.com^
 ||glidegenius.com^
 ||glimpsegenie.com^
@@ -944,6 +995,7 @@ data-e5.brmtr.org
 ||glonastracking.ru^
 ||glowstickspro.com^
 ||gluckcreek.online^
+||gmsstatic.com^
 ||gocareers.org^
 ||goffice.click^
 ||goffice.digital^
@@ -952,6 +1004,7 @@ data-e5.brmtr.org
 ||golden-scalen.com^
 ||gom-player.app^
 ||gom-player.net^
+||goo.su^
 ||gosinfobot.ru^
 ||gosportal.net^
 ||gossopka.forum^
@@ -965,6 +1018,7 @@ data-e5.brmtr.org
 ||graphicnamw.com^
 ||gravityforms.ir^
 ||greatness-marketing.top^
+||greedfortrip.com^
 ||greek.gb.net^
 ||greenhillmatrix.top^
 ||greexlx.beer^
@@ -976,6 +1030,7 @@ data-e5.brmtr.org
 ||grn.uk.com^
 ||groupriam.com^
 ||gsm.ftp.sh^
+||gsocket.io^
 ||gsxshpltd.com^
 ||gtisstorage.s3.amazonaws.com^
 ||gtv.uk.com^
@@ -988,6 +1043,7 @@ data-e5.brmtr.org
 ||h3i6j0k4-l7m8.ru^
 ||h4j3k2-a8nips7.ru^
 ||h6i1g9-d3z1ze8.ru^
+||habitsunrisenatureknee.com^
 ||hagara.fun^
 ||haijing88.com^
 ||haircutmenfrederickmd.com^
@@ -1001,9 +1057,11 @@ data-e5.brmtr.org
 ||headedforspace.com^
 ||headsity.com^
 ||healthcarefluent.com^
+||healthsave.net^
 ||heartp.top^
 ||heavylussy.su^
 ||hellowowo.com^
+||hendakhelifi.com^
 ||hepog.org^
 ||hequl.net^
 ||heruke.net^
@@ -1020,6 +1078,7 @@ data-e5.brmtr.org
 ||hightkdhe.store^
 ||hoffice.digital^
 ||holashgfg.org^
+||holdus.space^
 ||homeatedke.store^
 ||homefireman.xyz^
 ||homuncloud.su^
@@ -1027,6 +1086,7 @@ data-e5.brmtr.org
 ||horavd.xyz^
 ||hostbynet.ru^
 ||hosted-by-vdsina.ru^
+||hoster-kg.com^
 ||hostinfo-service.info^
 ||hostingersite.com^
 ||hostroids.com^
@@ -1035,7 +1095,9 @@ data-e5.brmtr.org
 ||hoteldinamo.com^
 ||hotporntv.net^
 ||hotrocce.xin^
+||hpsupporter.com^
 ||hr-resourse.com^
+||hsocket.io^
 ||htsfhtdrjbyy1bgxbv.cfd^
 ||hubet88.name^
 ||humanitas.si^
@@ -1133,9 +1195,11 @@ data-e5.brmtr.org
 ||jurasudfoot.com^
 ||justovertroo.com^
 ||jxuw3.com^
+||jyzyps.com^
 ||k1j9p4-t5q3.ru^
 ||k4marcas.com.br^
 ||kaliningrad-gorod.net^
+||kalkulator.store^
 ||karma0.xyz^
 ||kascas.gt.tc^
 ||katzstealer.com^
@@ -1150,6 +1214,7 @@ data-e5.brmtr.org
 ||keylumber.xyz^
 ||kgauditcheck.com^
 ||khabarovsk-krai.com^
+||khinkal.net^
 ||khitrayalisitsa.com^
 ||khoroshayamych.com^
 ||kia-almotores.s3.amazonaws.com^
@@ -1183,6 +1248,7 @@ data-e5.brmtr.org
 ||krondez.com^
 ||ksc-update.com^
 ||ksda.ct.ws^
+||ktnet.org^
 ||ktx.uk.com^
 ||kuchiku.digital^
 ||kufar.org^
@@ -1235,6 +1301,7 @@ data-e5.brmtr.org
 ||lininc.net^
 ||linkpc.net^
 ||linkservice-backup.com^
+||linkupconnect.app^
 ||linuxpedia.ru^
 ||linuxsecuritycont.com^
 ||liqz.lat^
@@ -1279,6 +1346,7 @@ data-e5.brmtr.org
 ||mabenterprises.net^
 ||madebysbk.com^
 ||magicpandas.fun^
+||magicstarmarket.online^
 ||magneri.pics^
 ||magnitgroup.com^
 ||magnitogorsk-mash.net^
@@ -1286,6 +1354,7 @@ data-e5.brmtr.org
 ||mail.center-mail.ru^
 ||mailboxarea.cloud^
 ||mailbycloud.com^
+||mail-identification.site^
 ||mailkeyboard.com^
 ||main-route.com^
 ||malvuqr.xyz^
@@ -1298,6 +1367,7 @@ data-e5.brmtr.org
 ||manualimpression.org^
 ||maper.info^
 ||marchline.org^
+||margarinka.xyz^
 ||marketru.net^
 ||markwbp.xyz^
 ||marle.io^
@@ -1312,6 +1382,7 @@ data-e5.brmtr.org
 ||maszgn.club^
 ||materdvc.beer^
 ||matkdpy.xyz^
+||max-telemetry.online^
 ||maxxdns.cfd^
 ||mcdir.me^
 ||mcnn.ru^
@@ -1333,6 +1404,7 @@ data-e5.brmtr.org
 ||melicov.top^
 ||melodicprogress.com^
 ||mensfjb.qpon^
+||merdekabaraabadi.com^
 ||metadopt.io^
 ||metavasipar.hu^
 ||metrics-strange.com^
@@ -1346,6 +1418,7 @@ data-e5.brmtr.org
 ||mgutu-vf.ru^
 ||michaelcheney.com^
 ||micrasoftwindow.com^
+||microsfot.vip^
 ||microsoft04web.com^
 ||microsoft11office.com^
 ||microsoft-flash.com^
@@ -1358,6 +1431,7 @@ data-e5.brmtr.org
 ||mindlevqtg.xyz^
 ||mindssurpass.com^
 ||mineconom.com^
+||minings.blog^
 ||miniorangeman.com^
 ||minjust-kg.com^
 ||minklinkaps.com^
@@ -1367,6 +1441,7 @@ data-e5.brmtr.org
 ||min-trud-gov.ru^
 ||minzdrav.life^
 ||mirconnect.info^
+||misconfigkick.store^
 ||misecure.com^
 ||misha-lomonosov.com^
 ||miskolopiyzf.com^
@@ -1414,6 +1489,7 @@ data-e5.brmtr.org
 ||murchisonspice.co.za^
 ||music.learnstore.vip^
 ||music-dev.learnstore.vip^
+||mustimus4646giris.xyz^
 ||mvecak.ru^
 ||mwdns.ru^
 ||mwideos.ru^
@@ -1421,9 +1497,11 @@ data-e5.brmtr.org
 ||myartsonline.com^
 ||myftp.info^
 ||mygamesonline.org^
+||mypero.com^
 ||mypressonline.com^
 ||myrostelecom.ru^
 ||mysafer.ru^
+||mysitte.online^
 ||mysterykamchatka.ru^
 ||mysynology.net^
 ||mytho.su^
@@ -1479,6 +1557,7 @@ data-e5.brmtr.org
 ||nigntboxcdn.url^
 ||nikolay-romanov.su^
 ||nitroca.biz^
+||niupilao.vip^
 ||nivad.io^
 ||nnbotnet.duckdns.org^
 ||nniir.com^
@@ -1494,16 +1573,25 @@ data-e5.brmtr.org
 ||npf-transneft.ru^
 ||npm.org^
 ||npmjs.com^
+||npo-almaz.cloud^
+||npo-almaz.live^
+||npo-almaz.pro^
 ||npo-avia.online^
+||npo-burevenyk.fun^
+||npo-burevenyk.my^
 ||nsau.edu.ru^
 ||nsitelecom.ru^
 ||nslookups.com^
 ||ntp.report^
 ||ntpack.online^
+||ntpcheck.online^
+||ntpfix.online^
 ||ntpluck.online^
 ||ntppools.com^
 ||ntpserverpool.com^
 ||ntpsum.online^
+||ntpsync.online^
+||ntpverify.online^
 ||ntsciz.ru^
 ||numupdate.url^
 ||nuzzyservices.com^
@@ -1537,6 +1625,7 @@ data-e5.brmtr.org
 ||onecdn.static.microsoft^
 ||onedriveconsole.com^
 ||onedrivesupport.net^
+||onenote-service.com^
 ||onesoftware.info^
 ||onethinkbar.com^
 ||onetoken.ink^
@@ -1562,6 +1651,7 @@ data-e5.brmtr.org
 ||ordinarniyvrach.ru^
 ||orienderi.com^
 ||orkprank.ru^
+||orve.top^
 ||ospanilaryl01.com^
 ||os-po.com^
 ||ostmarketing.com^
@@ -1623,6 +1713,7 @@ data-e5.brmtr.org
 ||petnibs.com^
 ||pftbbz.shop^
 ||pgware.com^
+||pharmaresearchqr.com^
 ||phasechangesolutions.com^
 ||phicdn.net^
 ||philion.store^
@@ -1643,6 +1734,7 @@ data-e5.brmtr.org
 ||pipeiro.ddns.net^
 ||pizzasthread.xyz^
 ||pl82.ru^
+||plainframe.info^
 ||plantlabelstore.com^
 ||plataukz.xin^
 ||playerdragonbike.com^
@@ -1652,6 +1744,7 @@ data-e5.brmtr.org
 ||plush-topaz.space^
 ||pngup.com^
 ||podiat.cyou^
+||poffice.site^
 ||policyset.com^
 ||pollocxpark.org^
 ||polybreadphx.com^
@@ -1675,6 +1768,7 @@ data-e5.brmtr.org
 ||precioustouchfoundation.org^
 ||precisionbiomeds.com^
 ||prekudinish.com^
+||presentboost.com^
 ||presentstructure.com^
 ||prezud.top^
 ||priborpz.space^
@@ -1728,6 +1822,7 @@ data-e5.brmtr.org
 ||q74vn.live^
 ||q9r2s8t1-u4v5.ru^
 ||qbit.arktk.xyz^
+||qenie.se^
 ||qevusa.com^
 ||qinformer.ru^
 ||qqoffice.ru^
@@ -1883,6 +1978,8 @@ data-e5.brmtr.org
 ||screenner.com^
 ||screenserv.com^
 ||screenshot.finance^
+||sdawx.shop^
+||sddfghj.com^
 ||sdsda.lat^
 ||securehubcloud.com^
 ||securemodem.com^
@@ -1895,6 +1992,7 @@ data-e5.brmtr.org
 ||serialmenot.com^
 ||serinfo.net^
 ||seriosbot.geek^
+||servehttp.com^
 ||serverdnsplan.net^
 ||servermanagemen.xyz^
 ||serverop-parametrs.com^
@@ -1924,6 +2022,7 @@ data-e5.brmtr.org
 ||shootr.cyou^
 ||shop-discount.xyz^
 ||shopdns.ru^
+||shorturl.at^
 ||show-in-mind.shop^
 ||shuiqianyeting.com^
 ||shujiebao.site^
@@ -1945,6 +2044,7 @@ data-e5.brmtr.org
 ||skk.uk.com^
 ||skunku.top^
 ||skycloudcenter.com^
+||skycom.support^
 ||sldnys.xyz^
 ||slomannyymonitor.com^
 ||slumpcute.com^
@@ -1954,6 +2054,7 @@ data-e5.brmtr.org
 ||smithcoinc.biz^
 ||smoothmacos.com^
 ||sntp-sync.com^
+||sofibo.info^
 ||softtelematic.com^
 ||soft-trust.com^
 ||softupdate.com^
@@ -1990,7 +2091,10 @@ data-e5.brmtr.org
 ||squarecircle.ru^
 ||srv5backupdb.org^
 ||srwinservice.com^
+||sslchck.online^
+||sslfix.online^
 ||sslsum.online^
+||sslvalid.online^
 ||sss.qwadx.com^
 ||sssjhvycytjnjoo.cn^
 ||stableconnection.org^
@@ -2071,8 +2175,11 @@ data-e5.brmtr.org
 ||syarousi-search.com^
 ||sync.nvdisplay.com^
 ||syncapiserv.com^
+||syncheaven.online^
+||syncpack.online^
 ||syncpulse.ru^
 ||sync-rtk-api.com^
+||synctimedate.com^
 ||synrxvtd.forum^
 ||syntrva.forum^
 ||syr015.ddns.net^
@@ -2094,6 +2201,7 @@ data-e5.brmtr.org
 ||tasteskate.xyz^
 ||tastqpk.xyz^
 ||tax-kg.com^
+||tdtu.org^
 ||teacoffeepremix.in^
 ||teambusiness-mail.ru^
 ||teamrising.ae^
@@ -2115,6 +2223,7 @@ data-e5.brmtr.org
 ||temp-xy.com^
 ||tenkoff.org^
 ||tent-lsk.ru^
+||terbang128.space^
 ||terinvest.org^
 ||terminal.eu.com^
 ||test.galaxias.cc^
@@ -2132,6 +2241,7 @@ data-e5.brmtr.org
 ||thelightpower.info^
 ||themasterscraft.com^
 ||the-mentor.s3.amazonaws.com^
+||themostbeautifulspark.com^
 ||thesnapchatmodapk.com^
 ||thetacticstore.com^
 ||thetripschool.com^
@@ -2148,7 +2258,11 @@ data-e5.brmtr.org
 ||thuyrxi.xyz^
 ||ticketsbrand.com^
 ||tilmx.xyz^
+||timecheck.site^
 ||time-dns.tech^
+||timefetch.online^
+||timeget.online^
+||timemirror.online^
 ||tipshub.net^
 ||tiresdoc.com^
 ||titco.xyz^
@@ -2193,6 +2307,7 @@ data-e5.brmtr.org
 ||triger-working.com^
 ||triobm.xyz^
 ||truecdnnetwork.com^
+||trulyst.org^
 ||trustbeam.space^
 ||trustedfiles.org^
 ||tticopn.my^
@@ -2221,6 +2336,7 @@ data-e5.brmtr.org
 ||u6v9w2x3-y4z7.ru^
 ||ubuntu-mirror.ru^
 ||uck3n.xyz^
+||udvyiwvfs.cyou^
 ||ugfdbijnjhf02jbhdfg9u.com^
 ||uihds73nwgydfhbhuifdf.com^
 ||ultimatecore.net^
@@ -2247,10 +2363,12 @@ data-e5.brmtr.org
 ||updatechecker.org^
 ||updatedownloader.com^
 ||updatee-msf.com^
+||update-rus.com^
 ||updates-drive.info^
 ||updateser.com^
 ||updateservs.com^
 ||updatesioa.ru^
+||updatetimedate.com^
 ||updatewebrtc.ru^
 ||upd-link6.com^
 ||upd-rkn.net^
@@ -2272,6 +2390,7 @@ data-e5.brmtr.org
 ||utopiamusic.com^
 ||utrenneyesolntse.com^
 ||utvp1.net^
+||uvgullasedu.com^
 ||v01d1t.lol^
 ||v7w4x1y3-z2axl9.ru^
 ||vaganetka.ru^
@@ -2290,6 +2409,8 @@ data-e5.brmtr.org
 ||vcc-library.uk^
 ||vcc-libraryguide.help^
 ||vcc-redistributable.help^
+||vdyke.online^
+||velikolepniykot.cfd^
 ||velyonar.com^
 ||venera-gimadieva.com^
 ||vergimh.forum^
@@ -2309,6 +2430,7 @@ data-e5.brmtr.org
 ||vinte.online^
 ||viorwvkz.asia^
 ||vip22gr.ru^
+||vip8888vn.xyz^
 ||virgomarketingsolutions.com^
 ||vishneviyjazz.ru^
 ||visokiywkaf.ru^
@@ -2335,9 +2457,11 @@ data-e5.brmtr.org
 ||vniirl-info.site^
 ||vniir-monitor.space^
 ||vniir-sales.space^
+||vniir-shop.live^
 ||voermeh.ru^
 ||voffice.top^
 ||voluntv.xyz^
+||vooxterra.org^
 ||vorots.ru^
 ||vpn.komaru.today^
 ||vps3nter.ir^
@@ -2437,6 +2561,7 @@ data-e5.brmtr.org
 ||wris.monster^
 ||wsconnection.xyz^
 ||wsdjcvfv.com^
+||wtfdomain.xyz^
 ||wv3link.com^
 ||wv3pub.com^
 ||wwwyandex.org^
@@ -2485,6 +2610,7 @@ data-e5.brmtr.org
 ||xtadts.ddns.net^
 ||xurekodip.com^
 ||xxxmorritas.com^
+||xxxx.vip^
 ||Xy7ozq.info^
 ||xyzserve.net^
 ||xzcgtffdlmn.cn^
@@ -2550,12 +2676,11 @@ data-e5.brmtr.org
 ||zumwalt.net^
 ||zwiirl.xyz^
 ||zynlimor.ru^
-||bmtr.org^
+||3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion^
 ||amvlfdftchgyoie7femnnivsfnqzizrljm5rbixgsxpzgdavdtkhtlad.onion^
+||curp2tphirch2s5tx72m37r7jpp2ksl2lnynk7ylydobyhm2uoqg56yd.onion^
 ||hellcakbszllztlyqbjzwcbdhfrodx55wq77kmftp4bhnhsnn5r3odad.onion^
 ||izsp6ipui4ctgxfugbgtu65kzefrucltyfpbxplmfybl5swiadpljmyd.onion^
-||lockbitfbinpwhbyomxkiqtwhwiyetrbkb4hnqmshaonqxmsrqwg7yad.onion^
-||lockbitsuppyx2jegaoyiw44ica5vdho63m5ijjlmfb7omq3tfr3qhyd.onion^
 ||lockbit7z2jwcskxpbokpemdxmltipntwlkmidcll2qirbu7ykg46eyd.onion^
 ||lockbit7z2mmiz3ryxafn5kapbvbbiywsxwovasfkgf5dqqp5kxlajad.onion^
 ||lockbit7z2og4jlsmdy7dzty3g42eu3gh2sx2b6ywtvhrjtss7li4fyd.onion^
@@ -2580,10 +2705,13 @@ data-e5.brmtr.org
 ||lockbit7z6f3gu6rjvrysn5gjbsqj3hk3bvsg64ns6pjldqr2xhvhsyd.onion^
 ||lockbit7z6qinyhhmibvycu5kwmcvgrbpvtztkvvmdce5zwtucaeyrqd.onion^
 ||lockbit7z6rzyojiye437jp744d4uwtff7aq7df7gh2jvwqtv525c4yd.onion^
+||lockbitfbinpwhbyomxkiqtwhwiyetrbkb4hnqmshaonqxmsrqwg7yad.onion^
+||lockbitsuppyx2jegaoyiw44ica5vdho63m5ijjlmfb7omq3tfr3qhyd.onion^
 ||oifmtnublnj43db247fupn2rnr4uclfhm2nyoilpixzd73spj42fe4id.onion^
 ||Olrh4mibs6216kkuvvjyc51rercqg5tz543r41sw3o6mh5qb7g7sneid.onion^
 ||pacrhxuvp7jkk6lrpo3qcdfus2y2jsn25cpbsy3mqncnhbs6gpzi5aad.onion^
 ||pdkmm57maikplkkpyd7jx47ckamqiz6f3htuvfa5dqadb766esflrlyd.onion^
+||sy4iovv42zejfvs7lzdoth2ddiogkxi3kn6dgfy42fxwr7zcchl3wjqd.onion^
 ||africa^
 ||ae^
 ||ar^
@@ -2728,6 +2856,7 @@ data-e5.brmtr.org
 ||si^
 ||space^
 ||store^
+||support^
 ||team^
 ||tech^
 ||tf^
