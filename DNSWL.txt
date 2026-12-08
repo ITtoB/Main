@@ -697,6 +697,9 @@ downloads.vivaldi.com
 kp-inform.ru
 user-events-notifier.dns-shop.ru
 drive.usercontent.google.com
+track.direct.2gis.com
+link.email.mtsbank.ru
+clck.ru
 cdnjs.cloudflare.com
 cdn.hostinux.network
 cdn.amplitude.com
@@ -1231,3 +1234,4 @@ neo.tildacdn.com
 @@||okko.tv^
 @@||marketo.com^
 @@||mtsbank.ru^
+@@||redirect.appmetrica.yandex.com^
