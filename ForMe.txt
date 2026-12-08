@@ -67,3 +67,4 @@ pclead.co.uk
 @@||c0d3x.workers.dev^
 @@||dexter1234.workers.dev^
 @@||ignatenko-alex-2017.workers.dev^
+@@||storage.beget.cloud^
