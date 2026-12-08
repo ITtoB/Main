@@ -39,7 +39,6 @@ kidcoral.com
 sparrow.cloudflare.com
 gh-proxy.com
 pclead.co.uk
-@@||kws*.*.co.uk^
 @@||discord.com^
 @@||discordapp.com^
 @@||comss.ru^
