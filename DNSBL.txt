@@ -1436,7 +1436,6 @@ data-e5.brmtr.org
 ||magnitogorsk-mash.net^
 ||mahjongtiles.it.com^
 ||mail.center-mail.ru^
-||mail.ru^
 ||mailboxarea.cloud^
 ||mailbycloud.com^
 ||mail-identification.site^
