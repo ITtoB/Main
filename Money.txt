@@ -1,4 +1,3 @@
-@@||ffbbbdc6d3c353211fe2ba39c9f744cd.com^
 @@||trustpool.ru^
 @@||trustpool.cc^
 @@||emcd.io^
@@ -27,3 +26,5 @@
 @@||on.aws^
 @@||facebook.com^
 @@||primis.tech^
+@@||ffbbbdc6d3c353211fe2ba39c9f744cd.com^
+@@||ffe390afd658c19dcbf707e0597b846d.de^
