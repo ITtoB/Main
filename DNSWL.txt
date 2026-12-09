@@ -840,6 +840,7 @@ neo.tildacdn.com
 @@||kinescope.io^
 @@||rn-card.ru^
 @@||braiton.ddnsgeek.com^
+@@||prolog.ddnsgeek.com^
 @@||cdn-tinkoff.ru^
 @@||autofaq.ai^
 @@||tinkoff.ru^
