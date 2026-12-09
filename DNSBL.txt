@@ -553,7 +553,6 @@ data-e5.brmtr.org
 ||cloudfiles001.com^
 ||cloudflare04us.com^
 ||cloudflaresrv.com^
-||cloudfront.net^
 ||cloudfrontsrv.com^
 ||cloudguide.in^
 ||cloud-home.casa^
