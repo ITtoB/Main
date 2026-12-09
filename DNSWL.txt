@@ -700,6 +700,8 @@ drive.usercontent.google.com
 track.direct.2gis.com
 link.email.mtsbank.ru
 clck.ru
+uslbs20-edge-global-5e64f9747ffb54f0.elb.eu-west-1.amazonaws.com
+litedev.hik-connect.com
 cdnjs.cloudflare.com
 cdn.hostinux.network
 cdn.amplitude.com
